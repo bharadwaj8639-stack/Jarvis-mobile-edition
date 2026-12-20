@@ -2,70 +2,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>J.A.R.V.I.S Mobile Edition</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S Mobile Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <h1>J.A.R.V.I.S</h1>
-    <p>MOBILE EDITION</p>
-</header>
+    <header>
+        <h1>J.A.R.V.I.S</h1>
+        <p>MOBILE EDITION</p>
+    </header>
 
-<div class="core">
-    <div class="ring r1"></div>
-    <div class="ring r2"></div>
-    <div class="center"></div>
-</div>
-
-<p class="core-text">CORE ACTIVE</p>
-
-<div class="status">
-    <h2>SYSTEM STATUS</h2>
-
-    <div class="row">
-        <span>AI CORE</span>
-        <b class="on" id="aiStatus">● READY</b>
+    <div class="core">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="center"></div>
     </div>
 
-    <div class="row">
-        <span>NETWORK</span>
-        <b class="off" id="networkStatus">○ STANDBY</b>
+    <div class="core-text">
+        SYSTEM ONLINE
     </div>
 
-    <div class="row">
-        <span>VOICE</span>
-        <b class="off">○ LOCKED</b>
+    <section class="status">
+        <h2>SYSTEM STATUS</h2>
+
+        <div class="row">
+            <span>AI CORE</span>
+            <span class="on">ONLINE</span>
+        </div>
+
+        <div class="row">
+            <span>NETWORK</span>
+            <span class="on">CONNECTED</span>
+        </div>
+
+        <div class="row">
+            <span>VOICE</span>
+            <span class="off">INACTIVE</span>
+        </div>
+
+        <div class="row">
+            <span>MEMORY</span>
+            <span class="on">READY</span>
+        </div>
+    </section>
+
+    <h2 class="chat-title">COMMUNICATION</h2>
+
+    <div class="chat" id="chat">
+        <div class="msg ai">
+            J.A.R.V.I.S: Hello Boss! Systems are online. How may I assist you?
+        </div>
     </div>
 
-    <div class="row">
-        <span>MEMORY</span>
-        <b class="off">○ LOCKED</b>
+    <div class="input-area">
+        <input
+            type="text"
+            id="msg"
+            placeholder="Enter your command..."
+            autocomplete="off"
+        >
+
+        <button id="send">SEND</button>
     </div>
-</div>
 
-<div class="chat" id="chat">
-    <div class="bot message">
-        J.A.R.V.I.S: Systems initialized. How may I assist you?
-    </div>
-</div>
-
-<div class="input-area">
-    <input
-        id="msg"
-        type="text"
-        placeholder="Ask J.A.R.V.I.S..."
-        autocomplete="off"
-    >
-
-    <button id="send">SEND</button>
-</div>
-
-<script src="script.js"></script>
+    <footer>
+        J.A.R.V.I.S SYSTEM © 2026
+    </footer>
 
 </body>
 </html>
-
